@@ -1,0 +1,133 @@
+2026-07-02 11:14:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 11:15:16 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 11:15:56 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 11:15:56 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 11:16:06 ERROR TC_001_AccountRegistrationTest:50 - Test failed: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='My Account']"}
+  (Session info: chrome=149.0.7827.116)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.44.0', revision: 'da2039b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c7a7247742d702969e8bf1c5222f178d, findElement {value=//span[normalize-space()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.116, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\nirup\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63402}, goog:processID: 21464, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63402/devtoo..., se:cdpVersion: 149.0.7827.116, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c7a7247742d702969e8bf1c5222f178d
+2026-07-02 11:16:06 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 11:25:50 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 11:25:53 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 11:25:53 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 11:25:53 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 11:25:54 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 11:25:55 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 11:25:56 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 11:25:56 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 11:26:03 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:26:13 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:26:16 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:27:33 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 11:27:40 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:27:50 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:27:53 INFO  TC_003_LoginDDT:69 - **** Finished TC_003_LoginDDT *****
+2026-07-02 11:28:06 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 11:28:08 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 11:28:53 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 11:28:58 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 11:28:58 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 11:28:58 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 11:28:58 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 11:28:59 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 11:29:00 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 11:29:00 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 11:29:02 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 11:29:05 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 14:37:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 14:37:51 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 14:37:51 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 14:37:51 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 14:37:52 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 14:37:53 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 14:37:53 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 14:37:53 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 14:37:57 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 14:37:59 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 14:40:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 14:40:18 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 14:40:18 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 14:40:18 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 14:40:18 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 14:40:22 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 14:40:22 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 14:40:22 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 14:40:24 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 14:40:27 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 14:43:20 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\grouping.xml
+
+2026-07-02 14:43:24 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 14:43:26 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 14:43:28 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 14:43:28 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 14:43:28 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 14:43:29 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 14:43:30 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 14:43:30 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 14:43:30 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 14:49:39 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 14:49:39 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 14:49:39 ERROR TC_001_AccountRegistrationTest:50 - Test failed: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2026-07-02 14:49:39 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 14:49:39 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 14:50:52 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 14:50:52 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 14:50:52 ERROR TC_001_AccountRegistrationTest:50 - Test failed: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+2026-07-02 14:50:52 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 14:50:52 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 15:06:33 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 15:06:36 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 15:06:38 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 15:08:52 INFO  Utils:112 - [TestNG] Running:
+  C:\Automation\Myworkspace\OpencartProject\master.xml
+
+2026-07-02 15:08:56 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 15:09:00 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 15:18:57 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 15:19:00 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 15:36:35 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 15:36:37 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 18:14:17 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 18:14:19 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 18:16:21 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 18:16:23 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 18:17:48 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 18:17:48 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 18:17:48 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 18:17:49 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 18:17:51 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 18:17:51 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 18:17:51 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 18:17:54 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 18:17:56 INFO  TC_002_LoginTest:41 - *** Login Finished ****
+2026-07-02 19:51:44 INFO  TC_001_AccountRegistrationTest:17 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-02 19:51:44 INFO  TC_001_AccountRegistrationTest:23 - Clicked on MyAccount Link.. 
+2026-07-02 19:51:44 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register Link.. 
+2026-07-02 19:51:45 INFO  TC_001_AccountRegistrationTest:30 - Providing customer details...
+2026-07-02 19:51:45 INFO  TC_001_AccountRegistrationTest:44 - Validating expected message..
+2026-07-02 19:51:47 INFO  TC_001_AccountRegistrationTest:46 - Test passed
+2026-07-02 19:51:47 INFO  TC_001_AccountRegistrationTest:55 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-02 19:51:52 INFO  TC_002_LoginTest:16 - *** Starting Login ****
+2026-07-02 19:51:55 INFO  TC_002_LoginTest:41 - *** Login Finished ****
